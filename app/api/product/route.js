@@ -1,5 +1,4 @@
-import { authOptions } from "@/app/api/auth/[...nextauth]/auth"
-
+import { auth } from "../../../auth";
 import Product from "../../../models/Product";
 import Category from "../../../models/Category";
 import connect from "../../../lib/db";
